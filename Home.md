@@ -1,9 +1,5 @@
 Welcome to the test-repo wiki!
 
-Hi 💀 💀 
-
-WEBHOOK TEST TIME
-
 TEST 2
 TEST 3
 TEST 4
